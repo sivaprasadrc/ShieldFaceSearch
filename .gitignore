@@ -1,0 +1,21 @@
+# Virtual Environment
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Test reports
+htmlcov/
+.pytest_cache/
+
+# Logs
+*.log
